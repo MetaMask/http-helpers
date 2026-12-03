@@ -45,15 +45,15 @@
     "@toruslabs/oxlint-config-typescript": "^1.1.0",
     "@toruslabs/torus-scripts": "^9.0.2",
     "@types/node": "^26.6.11",
-    "@vitest/browser-playwright": "5.1.0",
-    "@vitest/coverage-istanbul": "5.1.0",
+    "@vitest/browser-playwright": "5.1.1",
+    "@vitest/coverage-istanbul": "5.1.1",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.1",
     "playwright": "^1.65.1",
     "typescript": "^7.0.2",
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.6.0",
-    "vite-plus": "^1.6.0",
-    "vitest": "5.1.0",
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001",
+    "vite-plus": "1.8.0",
+    "vitest": "5.1.1",
     "vitest-fetch-mock": "^0.4.5"
   },
   "repository": {
@@ -79,8 +79,8 @@
     ]
   },
   "overrides": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@1.6.0",
-    "vitest": "5.1.0"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001",
+    "vitest": "5.1.1"
   },
   "engines": {
     "node": ">=24.22.0",
